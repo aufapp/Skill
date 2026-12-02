@@ -1,0 +1,366 @@
+{
+  "identitas_proyek": {
+    "project_id": "hantu-rumah-kosong",
+    "versi_skema": "1.0.0",
+    "dibuat_pada": "2026-12-02",
+    "bahasa": "id-ID",
+    "kreator": "Animation Video Skill Studio"
+  },
+  "judul": "Rumah Kosong Ujung Gang — Siluet di Balik Jendela",
+  "genre": ["Horor Atmosferik", "Misteri", "Horor Hangat"],
+  "premis": "Di ujung gang buntu yang sunyi, sebuah rumah kosong tak terawat selalu memperlihatkan bayangan seorang kakek berdiri di balik jendela setiap sore menjelang magrib. Anak kecil baru di gang itu akhirnya mengetahui bahwa sang kakek hanya menunggu cucunya pulang membawa layang-layang merah.",
+  "gaya_visual": {
+    "nama_gaya": "2D Cut-Out Horor Hangat Nusantara",
+    "teknik_animasi": "2D Digital Cut-Out Puppet Tweening + 2.5D Layer Parallax",
+    "outline": "bold_clean_black_3px",
+    "shading": "soft_minimal_cel_shading_with_radial_light_halo",
+    "proporsi_karakter": "chibi_capsule_body_large_head_double_eye_highlight",
+    "efek_atmosfer": ["floating_fireflies", "swaying_tall_grass", "warm_streetlamp_halo", "ghostly_65pct_opacity"]
+  },
+  "palet_warna": {
+    "latar_malam": "#0D202A",
+    "dinding_rumah_kosong": "#5F7876",
+    "kayu_pagar_lapuk": "#564434",
+    "lampu_gang_hangat": "#F3C373",
+    "layang_layang_merah": "#B84239",
+    "aksen_teks_highlight": "#F5C443"
+  },
+  "referensi_karakter": [
+    {
+      "char_id": "arip",
+      "nama": "Arip",
+      "peran": "Protagonis / Anak Tetangga Baru",
+      "usia_fisik": "Anak-anak (~9 tahun)",
+      "proporsi_tubuh": "Kapsul mungil pendek, rasio kepala:badan = 1:1.25",
+      "fitur_wajah_kunci": "Kulit sawo matang, rambut hitam pendek berponi rata, mata bulat besar polos dengan dua titik kilau putih",
+      "pakaian_dikunci": "Kaus kuning mustard (#D6A146) bergaris dada biru tua, celana pendek biru dongker, sandal jepit",
+      "aksesori_ikonik": "Layang-layang kertas warna merah bata tersangkut benang",
+      "status_visual": "normal",
+      "asset_ref_path": "assets/characters/arip_ref.png"
+    },
+    {
+      "char_id": "mbah_sastro",
+      "nama": "Mbah Sastro",
+      "peran": "Sosok Arwah Penunggu Jendela",
+      "usia_fisik": "Lansia (~72 tahun, abadi)",
+      "proporsi_tubuh": "Kapsul sedang agak kurus, bahu tenang",
+      "fitur_wajah_kunci": "Kulit hangat pucat semi-transparan, rambut putih tipis, kumis putih tipis, mata teduh tersenyum",
+      "pakaian_dikunci": "Kemeja koko putih kebiruan pudar berkancing kayu, sarung motif kotak cokelat-abu",
+      "aksesori_ikonik": "Tongkat kayu pendek yang disandarkan ke kusen jendela",
+      "status_visual": "arwah_transparan",
+      "asset_ref_path": "assets/characters/mbah_sastro_ref.png"
+    }
+  ],
+  "referensi_lokasi": [
+    {
+      "loc_id": "rumah_kosong_ujung_gang",
+      "nama": "Halaman Rumah Kosong Ujung Gang",
+      "deskripsi_arsitektur": "Rumah papan kayu dan tembok kusam (#5F7876) di ujung gang buntu berubin beton, pagar kayu lapuk miring, rumput liar setinggi lutut, atap genteng berlubang, dan jendela kayu depan dengan satu daun terbuka miring.",
+      "properti_kunci": ["jendela_depan_setengah_terbuka", "pagar_kayu_lapuk", "pohon_kelapa_latar", "lampu_tiang_gang"],
+      "lighting": "twilight_into_midnight_teal_with_warm_gang_lamp",
+      "asset_ref_path": "assets/locations/rumah_kosong_ujung_gang_ref.png"
+    }
+  ],
+  "spesifikasi_video": {
+    "aspect_ratio": "9:16",
+    "lebar": 1080,
+    "tinggi": 1920,
+    "fps": 30,
+    "format": "mp4",
+    "video_codec": "libx264",
+    "pixel_format": "yuv420p",
+    "crf": 20,
+    "preset": "medium",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_bitrate": "192k",
+    "target_durasi_detik": 34.0
+  },
+  "struktur_cerita": {
+    "babak": [
+      {"babak_id": "B1", "nama": "Hook Kesunyian Gang Buntu", "scene_ids": ["SC01"]},
+      {"babak_id": "B2", "nama": "Layang-Layang di Halaman Kosong", "scene_ids": ["SC02"]},
+      {"babak_id": "B3", "nama": "Kemunculan Sosok di Jendela", "scene_ids": ["SC03"]},
+      {"babak_id": "B4", "nama": "Pertemuan Hangat", "scene_ids": ["SC04"]},
+      {"babak_id": "B5", "nama": "Jendela yang Kini Tertutup Damai", "scene_ids": ["SC05"]}
+    ]
+  },
+  "konfigurasi_scene": [
+    {
+      "scene_id": "SC01",
+      "judul_scene": "Rumah Sunyi di Ujung Gang",
+      "babak_id": "B1",
+      "lokasi": "rumah_kosong_ujung_gang",
+      "waktu_kejadian": "Petang Menjelang Malam - 18:10 WIB",
+      "shots": [
+        {
+          "shot_id": "SC01_SH01",
+          "durasi": 4.5,
+          "karakter": [],
+          "posisi_karakter": {},
+          "ekspresi": {},
+          "gerakan_karakter": {},
+          "aksi": "Wide shot rumah kosong ujung gang yang sunyi; rumput liar bergoyang pelan dan daun jendela terbuka berdecit ringan.",
+          "komposisi_kamera": "wide_shot",
+          "sudut_kamera": "front_symmetrical",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Rumah kosong cat sage pudar di balik pagar kayu lapuk. Langit biru-teal gelap mulai bertabur bintang, siluet pohon kelapa di belakang, satu lampu tiang kuning menyala di gang sebelah kiri.",
+          "atmosfer": "sunyi_atmosferik",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Di ujung gang buntu itu ada satu rumah kosong yang nggak pernah berani dilewatin anak-anak habis magrib.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.35
+          },
+          "sound_effect": [{"id": "sfx_jangkrik_senja", "mulai_offset": 0.0, "durasi": 4.2, "volume_db": -18.0}],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "sunyi_misterius", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.4}
+        },
+        {
+          "shot_id": "SC01_SH02",
+          "durasi": 4.0,
+          "karakter": ["mbah_sastro"],
+          "posisi_karakter": {"mbah_sastro": "siluet_di_balik_jendela_depan"},
+          "ekspresi": {"mbah_sastro": "menatap_gang_dengan_rindu"},
+          "gerakan_karakter": {"mbah_sastro": "berdiri_diam_hampir_tak_bergerak"},
+          "aksi": "Di balik kaca jendela berdebu yang pecah sebagian, terlihat siluet transparan seorang kakek menatap lurus ke arah jalan gang.",
+          "komposisi_kamera": "medium_close_up",
+          "sudut_kamera": "three_quarter_right",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Jendela kayu setengah terbuka dengan kaca retak. Di baliknya tampak bayangan samar Mbah Sastro (opacity 55%) menatap keluar.",
+          "atmosfer": "merinding_pelan",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Katanya, tiap sore menjelang gelap, selalu ada bayangan kakek-kakek berdiri di balik jendela depan.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.3
+          },
+          "sound_effect": [{"id": "sfx_angin_derit_jendela", "mulai_offset": 1.0, "durasi": 2.4, "volume_db": -15.0}],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "sunyi_misterius", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.45}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC02",
+      "judul_scene": "Layang-Layang yang Jatuh",
+      "babak_id": "B2",
+      "lokasi": "rumah_kosong_ujung_gang",
+      "waktu_kejadian": "Malam - 18:30 WIB",
+      "shots": [
+        {
+          "shot_id": "SC02_SH01",
+          "durasi": 4.5,
+          "karakter": ["arip"],
+          "posisi_karakter": {"arip": "tengah_pagar_membuka_gerbang_pelan"},
+          "ekspresi": {"arip": "ragu_namun_polos"},
+          "gerakan_karakter": {"arip": "melangkah_hati_hati_di_atas_rumput_tinggi"},
+          "aksi": "Arip kecil masuk ke halaman rumah kosong untuk mengambil layang-layang merahnya yang jatuh di dekat tangga teras.",
+          "komposisi_kamera": "medium_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "gentle_pan_left",
+          "deskripsi_visual": "Arip berbaju kuning mustard melangkah pelan di halaman penuh rumput tinggi sambil menatap layang-layang merah bata yang tersangkut di dekat teras.",
+          "atmosfer": "tegang_polos",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Sampai suatu malem, layang-layang merah milik Arip nyangkut tepat di depan teras rumah itu.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.3
+          },
+          "sound_effect": [{"id": "sfx_rumput_terinjak", "mulai_offset": 0.8, "durasi": 2.5, "volume_db": -16.0}],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "tegang_halus", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "hard_cut", "durasi": 0.0}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC03",
+      "judul_scene": "Tatapan di Balik Jendela",
+      "babak_id": "B3",
+      "lokasi": "rumah_kosong_ujung_gang",
+      "waktu_kejadian": "Malam - 18:32 WIB",
+      "shots": [
+        {
+          "shot_id": "SC03_SH01",
+          "durasi": 4.5,
+          "karakter": ["arip", "mbah_sastro"],
+          "posisi_karakter": {
+            "arip": "kanan_depan_teras_menengadah_ke_jendela",
+            "mbah_sastro": "kiri_di_balik_jendela_menatap_layang_layang"
+          },
+          "ekspresi": {
+            "arip": "kaget_lalu_terdiam",
+            "mbah_sastro": "mata_berbinar_haru"
+          },
+          "gerakan_karakter": {
+            "arip": "memegang_erat_layang_layang_merah",
+            "mbah_sastro": "mencondongkan_kepala_sedikit_sambil_tersenyum"
+          },
+          "aksi": "Saat Arip mengambil layang-layang merah, sosok transparan Mbah Sastro muncul jelas di jendela dan tersenyum melihat layang-layang itu.",
+          "komposisi_kamera": "two_shot",
+          "sudut_kamera": "three_quarter_left",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Arip memegang layang-layang merah menghadap jendela. Di dalam jendela gelap, arwah Mbah Sastro tampak semi-transparan berpendar lembut menatap layang-layang merah.",
+          "atmosfer": "misteri_berubah_hangat",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Pas Arip ngangkat layang-layangnya, sosok di jendela itu bukan marah... malah senyum pelan.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.4
+          },
+          "sound_effect": [{"id": "sfx_hembusan_angin_lembut", "mulai_offset": 0.5, "durasi": 2.5, "volume_db": -17.0}],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "empati_hangat", "volume_db": -18.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.45}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC04",
+      "judul_scene": "Layang-Layang Untuk Sang Kakek",
+      "babak_id": "B4",
+      "lokasi": "rumah_kosong_ujung_gang",
+      "waktu_kejadian": "Malam - 18:35 WIB",
+      "shots": [
+        {
+          "shot_id": "SC04_SH01",
+          "durasi": 5.5,
+          "karakter": ["mbah_sastro"],
+          "posisi_karakter": {"mbah_sastro": "tengah_jendela_close_up"},
+          "ekspresi": {"mbah_sastro": "senyum_rindu_air_mata_halus"},
+          "gerakan_karakter": {"mbah_sastro": "melambaikan_tangan_pelan"},
+          "aksi": "Mbah Sastro berkata lirih bahwa cucunya dulu juga selalu membawa layang-layang merah setiap magrib.",
+          "komposisi_kamera": "close_up",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Wajah hangat arwah Mbah Sastro (opacity 65%) di bingkai jendela kayu dengan kunang-kunang kuning melayang di sekitarnya.",
+          "atmosfer": "haru_mendalam",
+          "dialog_atau_narasi": {
+            "tipe": "dialog",
+            "pembicara": "mbah_sastro",
+            "teks": "Dulu cucu Mbah juga bawa layangan merah kayak gitu tiap sore, Le...",
+            "jeda_awal": 0.3,
+            "jeda_akhir": 0.5
+          },
+          "sound_effect": [],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "haru_mayor", "volume_db": -17.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.45}
+        },
+        {
+          "shot_id": "SC04_SH02",
+          "durasi": 5.5,
+          "karakter": ["arip", "mbah_sastro"],
+          "posisi_karakter": {
+            "arip": "kanan_meletakkan_layang_layang_di_ambang_jendela",
+            "mbah_sastro": "kiri_tersenyum_lalu_memudar"
+          },
+          "ekspresi": {
+            "arip": "senyum_polos_penuh_empati",
+            "mbah_sastro": "lega_damai"
+          },
+          "gerakan_karakter": {
+            "arip": "meletakkan_layang_layang_merah_di_kusen_jendela",
+            "mbah_sastro": "mengangguk_haru_lalu_hilang_perlahan"
+          },
+          "aksi": "Arip menyandarkan layang-layang merahnya di kusen jendela; Mbah Sastro mengangguk damai lalu perlahan menghilang.",
+          "komposisi_kamera": "medium_two_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_pull_out",
+          "deskripsi_visual": "Arip berjinjit menaruh layang-layang merah di ambang jendela kayu, sementara sosok transparan Mbah Sastro tersenyum dan perlahan lenyap dalam pendaran cahaya.",
+          "atmosfer": "haru_lega_hangat",
+          "dialog_atau_narasi": {
+            "tipe": "dialog",
+            "pembicara": "arip",
+            "teks": "Buat Mbah aja ya, biar Mbah nggak nunggu sendirian lagi.",
+            "jeda_awal": 0.3,
+            "jeda_akhir": 0.7
+          },
+          "sound_effect": [],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "haru_mayor", "volume_db": -17.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.5}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC05",
+      "judul_scene": "Layang-Layang Merah di Ambang Jendela",
+      "babak_id": "B5",
+      "lokasi": "rumah_kosong_ujung_gang",
+      "waktu_kejadian": "Malam Berikutnya - 18:15 WIB",
+      "shots": [
+        {
+          "shot_id": "SC05_SH01",
+          "durasi": 5.5,
+          "karakter": ["arip"],
+          "posisi_karakter": {"arip": "tengah_gang_berjalan_lewat_sambil_menoleh_tersenyum"},
+          "ekspresi": {"arip": "senyum_ceria_hangat"},
+          "gerakan_karakter": {"arip": "melambai_pelan_ke_arah_jendela_lalu_berjalan_pulang"},
+          "aksi": "Rumah kosong kini sunyi tanpa bayangan sedih, hanya layang-layang merah bertengger manis di jendela sementara Arip melambai hangat saat lewat.",
+          "komposisi_kamera": "wide_shot",
+          "sudut_kamera": "front_symmetrical",
+          "pergerakan_kamera": "slow_pull_out",
+          "deskripsi_visual": "Rumah kosong ujung gang diterangi lampu jalan kuning hangat dan kunang-kunang lembut. Di ambang jendela depan bersandar layang-layang merah, Arip lewat sambil melambai kecil.",
+          "atmosfer": "damai_hangat_penutup",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Sejak hari itu nggak ada lagi bayangan di balik jendela, cuma layangan merah yang nemenin sepinya rumah ujung gang.",
+            "jeda_awal": 0.25,
+            "jeda_akhir": 0.9
+          },
+          "sound_effect": [{"id": "sfx_jangkrik_damai", "mulai_offset": 0.0, "durasi": 5.0, "volume_db": -20.0}],
+          "musik_latar": {"track_id": "bgm_atmosferik_hangat", "mood": "penutup_hangat", "volume_db": -18.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.7}
+        }
+      ]
+    }
+  ],
+  "konfigurasi_audio": {
+    "narator_voice": "pria_indonesia_hangat_tenang",
+    "kecepatan_narasi_wpm": 135,
+    "ambient_default": {
+      "id": "amb_gang_sunyi",
+      "deskripsi": "Suara jangkrik senja & angin malam halus di gang kampung",
+      "volume_db": -21.0,
+      "fade_in_detik": 1.0,
+      "fade_out_detik": 1.5
+    },
+    "musik_default": {
+      "id": "bgm_atmosferik_hangat",
+      "deskripsi": "Kalimba & piano minimalis lembut yang menjadi hangat di babak akhir",
+      "volume_db": -19.0,
+      "ducking_db": -6.0,
+      "fade_in_detik": 1.2,
+      "fade_out_detik": 2.0
+    },
+    "subtitle": {
+      "aktifkan": true,
+      "gaya": "kata_pendek_tebal_highlight_kuning",
+      "posisi_vertikal_persen": 72,
+      "ukuran_font": 56,
+      "warna_utama": "#FFFFFF",
+      "warna_sorot": "#F5C443",
+      "outline_px": 4
+    }
+  },
+  "pengaturan_rendering": {
+    "kualitas": "produksi",
+    "burn_subtitles": true,
+    "transisi_default": "cross_dissolve",
+    "durasi_transisi_default": 0.45,
+    "ken_burns_intensitas": 0.06,
+    "batas_toleransi_durasi_detik": 2.5
+  },
+  "struktur_folder_output": {
+    "root_output": "output/hantu-rumah-kosong",
+    "storyboard": "storyboard",
+    "aset_visual": "assets",
+    "audio_mix": "audio",
+    "scene_renders": "renders/scenes",
+    "final_video": "renders/final/hantu_rumah_kosong.mp4",
+    "laporan_qc": "qc_report.json"
+  }
+}

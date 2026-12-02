@@ -1,0 +1,6 @@
+{
+  "name": "Animation Video Skill Studio",
+  "description": "Sistem skill produksi video animasi 2D Horor Hangat Nusantara berbasis analisis video referensi, lengkap dengan standar storyboard, skrip Python modular, dan template proyek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

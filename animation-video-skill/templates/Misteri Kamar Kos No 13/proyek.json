@@ -1,0 +1,457 @@
+{
+  "identitas_proyek": {
+    "project_id": "misteri-kamar-kos-no-13",
+    "versi_skema": "1.0.0",
+    "dibuat_pada": "2026-12-02",
+    "bahasa": "id-ID",
+    "kreator": "Animation Video Skill Studio"
+  },
+  "judul": "Kamar Kos No 13 — Ketukan Jam Satu Malam",
+  "genre": ["Misteri", "Horor Psikologis", "Horor Hangat"],
+  "premis": "Setiap pukul 01.13 dini hari, penghuni kamar kos sebelah selalu mendengar suara mesin ketik dan ketukan lembut di dinding kamar nomor 13 yang terkunci rapat selama lima belas tahun. Di balik suasana mencekam itu, tersimpan surat perpisahan seorang mahasiswa perantau yang belum sempat dikirimkan kepada ibunya.",
+  "gaya_visual": {
+    "nama_gaya": "2D Cut-Out Horor Hangat Nusantara",
+    "teknik_animasi": "2D Digital Cut-Out Puppet Tweening + 2.5D Layer Parallax",
+    "outline": "bold_clean_black_3px",
+    "shading": "soft_minimal_cel_shading_with_radial_light_halo",
+    "proporsi_karakter": "chibi_capsule_body_large_head_double_eye_highlight",
+    "efek_atmosfer": ["floating_dust_motes", "warm_bulb_halo", "subtle_vignette", "ghostly_65pct_opacity"]
+  },
+  "palet_warna": {
+    "latar_malam": "#0B1D26",
+    "dinding_koridor": "#4E6868",
+    "kayu_pintu_tua": "#4B3A2C",
+    "cahaya_lampu_hangat": "#F4C87A",
+    "aksen_misteri": "#8FAFB0",
+    "aksen_teks_highlight": "#F5C443"
+  },
+  "referensi_karakter": [
+    {
+      "char_id": "dimas",
+      "nama": "Dimas",
+      "peran": "Protagonis / Mahasiswa Penghuni Kamar 12",
+      "usia_fisik": "Dewasa Muda (~21 tahun)",
+      "proporsi_tubuh": "Kapsul ramping pendek, rasio kepala:badan = 1:1.35",
+      "fitur_wajah_kunci": "Kulit sawo matang (#B97D56), rambut hitam belah samping agak berantakan, mata bulat dengan sorot putih ganda, kantung mata tipis karena kurang tidur",
+      "pakaian_dikunci": "Sweater rajut biru dongker (#2C4359) dengan kerah kaus putih, celana kain abu-abu gelap, sandal jepit karet",
+      "aksesori_ikonik": "Kacamata kotak tipis dan cangkir kopi kaleng",
+      "status_visual": "normal",
+      "asset_ref_path": "assets/characters/dimas_ref.png"
+    },
+    {
+      "char_id": "pak_haryo",
+      "nama": "Pak Haryo",
+      "peran": "Penjaga Kos Lansia",
+      "usia_fisik": "Lansia (~62 tahun)",
+      "proporsi_tubuh": "Kapsul gempal pendek, bahu sedikit membungkuk",
+      "fitur_wajah_kunci": "Kulit sawo matang gelap, kumis abu-abu pendek, rambut uban tipis di samping, ekspresi tenang penuh rahasia",
+      "pakaian_dikunci": "Kemeja batik cokelat pudar lengan pendek, sarung kotak-kotak hijau gelap, peci hitam pudar",
+      "aksesori_ikonik": "Gantungan kunci kuningan besar dan senter jadul",
+      "status_visual": "normal",
+      "asset_ref_path": "assets/characters/pak_haryo_ref.png"
+    },
+    {
+      "char_id": "arwah_bagas",
+      "nama": "Mas Bagas",
+      "peran": "Arwah Penghuni Lama Kamar 13",
+      "usia_fisik": "Dewasa Muda (~23 tahun, abadi)",
+      "proporsi_tubuh": "Kapsul ramping, postur duduk menunduk di depan meja",
+      "fitur_wajah_kunci": "Wajah ramah pucat kebiruan lembut, rambut hitam klimis rapi, mata hangat sedikit berkaca-kaca",
+      "pakaian_dikunci": "Kemeja flanel pudar kotak krem-abu lengan digulung, celana panjang gelap",
+      "aksesori_ikonik": "Pulpen dan tumpukan kertas surat kuning tua",
+      "status_visual": "arwah_transparan",
+      "asset_ref_path": "assets/characters/arwah_bagas_ref.png"
+    }
+  ],
+  "referensi_lokasi": [
+    {
+      "loc_id": "lorong_kos_malam",
+      "nama": "Lorong Lantai Dua Kos-Kosan",
+      "deskripsi_arsitektur": "Koridor sempit berpapan semen retak dan dinding cat sage kusam (#4E6868) dengan deretan pintu kayu bernomor kuningan. Pintu kamar 13 paling ujung digembok berkarat dengan cat mengelupas.",
+      "properti_kunci": ["pintu_no_13_tergembok", "lampu_koridor_kedip_hangat", "rak_sepatu_kayu_tua", "jam_dinding_koridor"],
+      "lighting": "low_key_midnight_teal_with_single_warm_corridor_bulb",
+      "asset_ref_path": "assets/locations/lorong_kos_malam_ref.png"
+    },
+    {
+      "loc_id": "kamar_12_dimas",
+      "nama": "Kamar Kos No 12",
+      "deskripsi_arsitektur": "Kamar mahasiswa mungil bersebelahan langsung dengan kamar 13, kasur lipat di sisi kiri, meja belajar kayu menghadap tembok pembatas.",
+      "properti_kunci": ["meja_belajar_dan_lampu_baca", "tembok_pembatas_retak_halus", "jam_meja_digital_0113"],
+      "lighting": "warm_desk_lamp_contrast_against_teal_shadows",
+      "asset_ref_path": "assets/locations/kamar_12_dimas_ref.png"
+    },
+    {
+      "loc_id": "dalam_kamar_13",
+      "nama": "Interior Kamar Kos No 13",
+      "deskripsi_arsitektur": "Ruangan berdebu yang membeku di tahun 2011: meja kayu tua di dekat jendela berteralis, mesin ketik mekanik hitam, kalender dinding tua, dan amplop surat belum berprangko.",
+      "properti_kunci": ["mesin_ketik_hitam", "amplop_surat_untuk_ibu", "jendela_berdebu_cahaya_bulan"],
+      "lighting": "moonlight_beam_teal_with_soft_ghostly_aura",
+      "asset_ref_path": "assets/locations/dalam_kamar_13_ref.png"
+    }
+  ],
+  "spesifikasi_video": {
+    "aspect_ratio": "9:16",
+    "lebar": 1080,
+    "tinggi": 1920,
+    "fps": 30,
+    "format": "mp4",
+    "video_codec": "libx264",
+    "pixel_format": "yuv420p",
+    "crf": 20,
+    "preset": "medium",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_bitrate": "192k",
+    "target_durasi_detik": 42.0
+  },
+  "struktur_cerita": {
+    "babak": [
+      {"babak_id": "B1", "nama": "Hook Misteri", "scene_ids": ["SC01"]},
+      {"babak_id": "B2", "nama": "Ketegangan Psikologis", "scene_ids": ["SC02"]},
+      {"babak_id": "B3", "nama": "Kesaksian Penjaga Kos", "scene_ids": ["SC03"]},
+      {"babak_id": "B4", "nama": "Konfrontasi & Kebenaran", "scene_ids": ["SC04"]},
+      {"babak_id": "B5", "nama": "Pelepasan Hangat", "scene_ids": ["SC05"]}
+    ]
+  },
+  "konfigurasi_scene": [
+    {
+      "scene_id": "SC01",
+      "judul_scene": "Pintu Terkunci Jam 01.13",
+      "babak_id": "B1",
+      "lokasi": "lorong_kos_malam",
+      "waktu_kejadian": "Malam - 01:13 WIB",
+      "shots": [
+        {
+          "shot_id": "SC01_SH01",
+          "durasi": 4.0,
+          "karakter": [],
+          "posisi_karakter": {},
+          "ekspresi": {},
+          "gerakan_karakter": {},
+          "aksi": "Kamera mendorong pelan menyusuri lorong kos sunyi menuju pintu nomor 13 yang digembok berkarat, sementara terdengar bunyi tuts mesin ketik dari dalam.",
+          "komposisi_kamera": "wide_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Lorong kos sempit di lantai dua. Lampu bohlam kuning redup di langit-langit berkedip pelan. Di ujung lorong berdiri pintu kayu tua bernomor kuningan '13' dengan rantai gembok berkarat. Partikel debu melayang pelan di berkas cahaya.",
+          "atmosfer": "sunyi_mencekam_psikologis",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Tiap malem jam satu lewat tiga belas, kamar nomor tiga belas selalu bunyi.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.3
+          },
+          "sound_effect": [{"id": "sfx_mesin_ketik_pelan", "mulai_offset": 0.8, "durasi": 2.8, "volume_db": -14.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "misterius_sunyi", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.4}
+        },
+        {
+          "shot_id": "SC01_SH02",
+          "durasi": 4.0,
+          "karakter": [],
+          "posisi_karakter": {},
+          "ekspresi": {},
+          "gerakan_karakter": {},
+          "aksi": "Close-up gembok berkarat dan pelat angka 13; terdengar ketukan tiga kali dari sisi dalam pintu.",
+          "komposisi_kamera": "close_up",
+          "sudut_kamera": "front_symmetrical",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Pelat kuningan berdebu bertuliskan angka '13' dan gembok besi tua berkarat. Debu tipis bergetar halus saat pintu diketuk pelan dari dalam.",
+          "atmosfer": "tegang_pelan",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Padahal kamarnya udah digembok dari lima belas tahun lalu.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.4
+          },
+          "sound_effect": [{"id": "sfx_ketukan_pintu_tiga_kali", "mulai_offset": 1.6, "durasi": 1.5, "volume_db": -12.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "misterius_sunyi", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "hard_cut", "durasi": 0.0}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC02",
+      "judul_scene": "Suara di Balik Tembok Kamar 12",
+      "babak_id": "B2",
+      "lokasi": "kamar_12_dimas",
+      "waktu_kejadian": "Malam - 01:14 WIB",
+      "shots": [
+        {
+          "shot_id": "SC02_SH01",
+          "durasi": 4.5,
+          "karakter": ["dimas"],
+          "posisi_karakter": {"dimas": "tengah_meja_belajar_menghadap_dinding_kanan"},
+          "ekspresi": {"dimas": "tertegun_menajamkan_telinga"},
+          "gerakan_karakter": {"dimas": "menoleh_pelan_ke_tembok_kanan_menurunkan_gelas"},
+          "aksi": "Dimas menghentikan aktivitas belajarnya lalu menempelkan telinga ke tembok pembatas kamar 13.",
+          "komposisi_kamera": "medium_shot",
+          "sudut_kamera": "three_quarter_left",
+          "pergerakan_kamera": "gentle_pan_right",
+          "deskripsi_visual": "Kamar 12 diterangi lampu meja hangat. Dimas duduk di kursi kayu, cangkir kaleng di meja. Ia menempelkan telinganya ke dinding pudar yang memiliki retakan rambut halus.",
+          "atmosfer": "penasaran_mencekam",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Dimas yang ngekos di sebelah sering nempel di tembok, ngedengerin ketikan itu.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.3
+          },
+          "sound_effect": [{"id": "sfx_mesin_ketik_teredam", "mulai_offset": 0.5, "durasi": 3.5, "volume_db": -16.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "tegang_halus", "volume_db": -20.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.4}
+        },
+        {
+          "shot_id": "SC02_SH02",
+          "durasi": 4.0,
+          "karakter": ["dimas"],
+          "posisi_karakter": {"dimas": "tengah_frame_close_up"},
+          "ekspresi": {"dimas": "cemas_terkejut_halus"},
+          "gerakan_karakter": {"dimas": "mata_melebar_saat_ketukan_berhenti"},
+          "aksi": "Suara ketikan mendadak berhenti dan digantikan helaan napas lirih dari balik tembok.",
+          "komposisi_kamera": "close_up",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Wajah Dimas berkacamata kotak terkena bias hangat lampu meja di sisi kiri dan bayangan teal gelap di sisi kanan.",
+          "atmosfer": "psikologis_hening",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Tiba-tiba suara mesin ketiknya berhenti, diganti suara orang narik napas pelan.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.5
+          },
+          "sound_effect": [{"id": "sfx_helaan_napas_lirih", "mulai_offset": 2.0, "durasi": 1.4, "volume_db": -15.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "tegang_halus", "volume_db": -22.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.45}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC03",
+      "judul_scene": "Cerita Pak Haryo di Teras Kos",
+      "babak_id": "B3",
+      "lokasi": "lorong_kos_malam",
+      "waktu_kejadian": "Malam - 01:20 WIB",
+      "shots": [
+        {
+          "shot_id": "SC03_SH01",
+          "durasi": 5.0,
+          "karakter": ["pak_haryo", "dimas"],
+          "posisi_karakter": {
+            "pak_haryo": "kiri_lorong_menghadap_kanan",
+            "dimas": "kanan_lorong_menghadap_kiri"
+          },
+          "ekspresi": {
+            "pak_haryo": "sedih_bijaksana",
+            "dimas": "mendengarkan_serius"
+          },
+          "gerakan_karakter": {
+            "pak_haryo": "menggenggam_kunci_kuningan_berbicara_pelan",
+            "dimas": "mengangguk_pelan"
+          },
+          "aksi": "Pak Haryo menjelaskan bahwa kamar 13 dulu milik Mas Bagas yang berpulang sebelum sempat mengirim surat terakhirnya.",
+          "komposisi_kamera": "two_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "static_breath",
+          "deskripsi_visual": "Dimas dan Pak Haryo berdiri di lorong kos di bawah lampu bohlam hangat. Pintu kamar 13 tampak blur di latar belakang.",
+          "atmosfer": "empati_sendu",
+          "dialog_atau_narasi": {
+            "tipe": "dialog",
+            "pembicara": "pak_haryo",
+            "teks": "Dulu kamar itu punya Mas Bagas, Mas. Dia ngetik surat buat ibunya sebelum sakit keras.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.4
+          },
+          "sound_effect": [],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "sendu_empati", "volume_db": -19.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.45}
+        },
+        {
+          "shot_id": "SC03_SH02",
+          "durasi": 4.5,
+          "karakter": ["pak_haryo", "dimas"],
+          "posisi_karakter": {
+            "pak_haryo": "kiri_membuka_gembok_pintu_13",
+            "dimas": "kanan_di_belakang_pak_haryo"
+          },
+          "ekspresi": {
+            "pak_haryo": "ikhlas_mantap",
+            "dimas": "tegang_penuh_hormat"
+          },
+          "gerakan_karakter": {"pak_haryo": "memutar_kunci_dan_mendorong_pintu_terbuka_pelan"},
+          "aksi": "Pak Haryo membuka gembok kamar 13 untuk pertama kalinya setelah 15 tahun bersama Dimas.",
+          "komposisi_kamera": "medium_shot",
+          "sudut_kamera": "three_quarter_right",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Tangan Pak Haryo membuka gembok tua, pintu kayu berderit terbuka memperlihatkan celah cahaya bulan biru-teal dari dalam ruangan.",
+          "atmosfer": "khidmat_misterius",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Malam itu, Pak Haryo mutusin buat buka pintu kamar tiga belas bareng Dimas.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.3
+          },
+          "sound_effect": [{"id": "sfx_gembok_dan_pintu_berderit", "mulai_offset": 0.9, "durasi": 2.4, "volume_db": -13.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "sendu_empati", "volume_db": -19.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.5}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC04",
+      "judul_scene": "Surat Terakhir di Meja Tua",
+      "babak_id": "B4",
+      "lokasi": "dalam_kamar_13",
+      "waktu_kejadian": "Malam - 01:22 WIB",
+      "shots": [
+        {
+          "shot_id": "SC04_SH01",
+          "durasi": 5.0,
+          "karakter": ["arwah_bagas", "dimas"],
+          "posisi_karakter": {
+            "arwah_bagas": "kiri_duduk_di_kursi_meja_ketik",
+            "dimas": "kanan_berdiri_dekat_ambang_pintu"
+          },
+          "ekspresi": {
+            "arwah_bagas": "lembut_berkaca_kaca_senyum_tipis",
+            "dimas": "terdiam_haru_tidak_takut"
+          },
+          "gerakan_karakter": {
+            "arwah_bagas": "menoleh_pelan_dan_menunjuk_amplop_kuning",
+            "dimas": "melangkah_satu_langkah_maju_mengangguk"
+          },
+          "aksi": "Sosok transparan Mas Bagas menoleh ke arah Dimas dan menunjuk sepucuk amplop yang belum terkirim di samping mesin ketik.",
+          "komposisi_kamera": "medium_two_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_push_in",
+          "deskripsi_visual": "Di dalam kamar berdebu diterangi cahaya bulan dari jendela berteralis, arwah Mas Bagas tembus pandang (opacity 65%, pendaran putih lembut) duduk di depan mesin ketik sambil menunjuk amplop bertuliskan 'Untuk Ibu'.",
+          "atmosfer": "haru_supernatural_hangat",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Sosok Mas Bagas cuma senyum tipis, lalu nunjuk amplop kuning di sebelah mesin ketik.",
+            "jeda_awal": 0.2,
+            "jeda_akhir": 0.5
+          },
+          "sound_effect": [{"id": "sfx_dengung_aura_halus", "mulai_offset": 0.4, "durasi": 3.0, "volume_db": -18.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "haru_klimaks", "volume_db": -17.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "cross_dissolve", "durasi": 0.4}
+        },
+        {
+          "shot_id": "SC04_SH02",
+          "durasi": 5.5,
+          "karakter": ["dimas", "arwah_bagas"],
+          "posisi_karakter": {
+            "dimas": "kanan_mengambil_amplop_kuning",
+            "arwah_bagas": "kiri_perlahan_memudar"
+          },
+          "ekspresi": {
+            "dimas": "mata_berkaca_penuh_janji",
+            "arwah_bagas": "senyum_lega_tulus"
+          },
+          "gerakan_karakter": {
+            "dimas": "mengambil_amplop_dengan_dua_tangan",
+            "arwah_bagas": "mengangguk_lalu_memudar_menjadi_partikel_cahaya"
+          },
+          "aksi": "Dimas berjanji mengantarkan surat itu ke rumah ibu Mas Bagas; sosok arwah pun tersenyum lega lalu perlahan menghilang.",
+          "komposisi_kamera": "medium_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_pull_out",
+          "deskripsi_visual": "Dimas memegang amplop tua dengan hormat, sementara bayangan transparan Mas Bagas perlahan memudar menjadi partikel cahaya hangat ke arah jendela.",
+          "atmosfer": "haru_lega_hangat",
+          "dialog_atau_narasi": {
+            "tipe": "dialog",
+            "pembicara": "dimas",
+            "teks": "Biar saya yang anterin suratnya ke Ibu, Mas.",
+            "jeda_awal": 0.3,
+            "jeda_akhir": 0.8
+          },
+          "sound_effect": [{"id": "sfx_kertas_surat", "mulai_offset": 0.6, "durasi": 1.2, "volume_db": -15.0}],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "haru_mayor", "volume_db": -16.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.5}
+        }
+      ]
+    },
+    {
+      "scene_id": "SC05",
+      "judul_scene": "Koridor yang Kini Tenang",
+      "babak_id": "B5",
+      "lokasi": "lorong_kos_malam",
+      "waktu_kejadian": "Malam Berikutnya - 01:13 WIB",
+      "shots": [
+        {
+          "shot_id": "SC05_SH01",
+          "durasi": 5.5,
+          "karakter": ["dimas"],
+          "posisi_karakter": {"dimas": "tengah_lorong_berdiri_tenang_menatap_pintu_13"},
+          "ekspresi": {"dimas": "senyum_hangat_damai"},
+          "gerakan_karakter": {"dimas": "menepuk_pintu_kamar_13_pelan_lalu_berjalan_masuk_kamar_12"},
+          "aksi": "Pukul 01.13 berlalu dalam kesunyian yang damai; tidak ada lagi suara mesin ketik, hanya lampu lorong yang bersinar hangat.",
+          "komposisi_kamera": "wide_shot",
+          "sudut_kamera": "eye_level",
+          "pergerakan_kamera": "slow_pull_out",
+          "deskripsi_visual": "Lorong kos yang sama seperti pembukaan, kini tampak lebih hangat dengan cahaya lampu bohlam stabil dan partikel debu keemasan lembut. Dimas tersenyum di depan pintu 13 sebelum beristirahat.",
+          "atmosfer": "damai_hangat_penutup",
+          "dialog_atau_narasi": {
+            "tipe": "narasi",
+            "pembicara": "narator",
+            "teks": "Sejak suratnya sampai, jam satu lewat tiga belas nggak pernah bunyi lagi. Kamar tiga belas akhirnya beneran tidur.",
+            "jeda_awal": 0.25,
+            "jeda_akhir": 0.9
+          },
+          "sound_effect": [],
+          "musik_latar": {"track_id": "bgm_psikologis_hangat", "mood": "penutup_hangat", "volume_db": -18.0, "ducking": true},
+          "transisi_berikutnya": {"tipe": "fade_black", "durasi": 0.7}
+        }
+      ]
+    }
+  ],
+  "konfigurasi_audio": {
+    "narator_voice": "pria_indonesia_hangat_tenang",
+    "kecepatan_narasi_wpm": 135,
+    "ambient_default": {
+      "id": "amb_malam_kos",
+      "deskripsi": "Suara malam perkotaan jauh + dengung kipas angin pelan + jangkrik halus",
+      "volume_db": -22.0,
+      "fade_in_detik": 1.0,
+      "fade_out_detik": 1.5
+    },
+    "musik_default": {
+      "id": "bgm_psikologis_hangat",
+      "deskripsi": "Piano minimalis minor beralih ke progresi hangat mayor di babak 4-5",
+      "volume_db": -19.0,
+      "ducking_db": -6.0,
+      "fade_in_detik": 1.2,
+      "fade_out_detik": 2.0
+    },
+    "subtitle": {
+      "aktifkan": true,
+      "gaya": "kata_pendek_tebal_highlight_kuning",
+      "posisi_vertikal_persen": 72,
+      "ukuran_font": 56,
+      "warna_utama": "#FFFFFF",
+      "warna_sorot": "#F5C443",
+      "outline_px": 4
+    }
+  },
+  "pengaturan_rendering": {
+    "kualitas": "produksi",
+    "burn_subtitles": true,
+    "transisi_default": "cross_dissolve",
+    "durasi_transisi_default": 0.4,
+    "ken_burns_intensitas": 0.06,
+    "batas_toleransi_durasi_detik": 2.5
+  },
+  "struktur_folder_output": {
+    "root_output": "output/misteri-kamar-kos-no-13",
+    "storyboard": "storyboard",
+    "aset_visual": "assets",
+    "audio_mix": "audio",
+    "scene_renders": "renders/scenes",
+    "final_video": "renders/final/misteri_kamar_kos_no_13.mp4",
+    "laporan_qc": "qc_report.json"
+  }
+}
